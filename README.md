@@ -180,4 +180,4 @@ Este projeto foi desenvolvido com auxílio do assistente de IA, utilizado para e
     ![Tela de Login](./screenshots/Login.png)
 
 
-
+Projeto desenvolvido por Ian Gabriel Giannatassio Lima.
