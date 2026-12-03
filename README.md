@@ -181,3 +181,5 @@ Este projeto foi desenvolvido com auxílio do assistente de IA, utilizado para e
 
 
 Projeto desenvolvido por Ian Gabriel Giannatassio Lima.
+disciplina: APLICAÇÕES FRONT END
+professor e tutor: Juliano Ramos Matos
